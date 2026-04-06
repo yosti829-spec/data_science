@@ -2,13 +2,15 @@
  Python Practice Programs
 
 This repository contains simple Python programs.
- 3. Prime Number Checker
+ 1. check if the number is Prime or not
+ I write two codes for this programs/tasks
 
 * This program checks if a number is prime.
 * A prime number is a number that can only be divided by 1 and itself.
-* The program uses a loop to check this.
+* The program uses a loop ,condition,operators(eg.logical operator(or)) to check this.
 
- 2. Largest Number Finder
+ 2. find the largest number from a input list
+* I write two codes for this programs/tasks
 
 * This program asks the user to enter numbers.
 * The numbers are written in one line separated by space.
@@ -34,6 +36,7 @@ Technologies Used
   * Loops
   * If-else conditions
   * User input
+  * logical operator
 
  How to Run
 
